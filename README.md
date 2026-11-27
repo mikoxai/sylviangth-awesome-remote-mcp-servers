@@ -1220,6 +1220,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Set up TikTok LIVE overlays for OBS and TikTok LIVE Studio: create and edit scenes (gift alerts, goals, battle effects, chat games), put a scene on stream, send test alerts, edit the link-in-bio page, and read past LIVE, gift and battle stats
 - **Access:** Server available at `https://api.overtok.live/mcp` (Streamable HTTP) with OAuth sign-in to an Overtok account; paid, with a 7-day free trial and no card. Also in the official MCP Registry as `live.overtok/overtok`
 
+#### [VidLab](https://vidlab.ai/docs)
+
+- **Offers:** Unified AI video, image, audio, and AI UGC ad generation across 95 models from 17 makers (Seedance 2.5, Veo 3.1, Kling 4.0, Wan 3.0, Nano Banana Pro, VidLab UGC Image 1) with free upfront USD price quotes, spend caps, and $0 failed runs
+- **Access:** Official remote Streamable HTTP MCP server at `https://vidlab.ai/mcp` (OAuth 2.1) or `https://vidlab.ai/api/developers/v1/mcp` (Bearer API key). Claude Code: `claude mcp add --transport http vidlab https://vidlab.ai/mcp`. Live price index: https://vidlab.ai/ai-video-api-price-index
+
 ### Payments & Commerce
 
 #### [PayPal MCP](https://developer.paypal.com/tools/mcp-server/)
